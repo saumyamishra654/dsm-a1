@@ -1,0 +1,16 @@
+{
+  "kerala_2018": {
+    "hazard_exposure": 7.0,
+    "vulnerability": 4.9,
+    "lack_coping_capacity": 5.3,
+    "overall_risk": 5.8,
+    "label": "India (Kerala)"
+  },
+  "nigeria_2024": {
+    "hazard_exposure": 6.8,
+    "vulnerability": 7.1,
+    "lack_coping_capacity": 7.6,
+    "overall_risk": 7.2,
+    "label": "Nigeria"
+  }
+}

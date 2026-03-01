@@ -1,0 +1,1 @@
+Declaration here: I used AI for verification of my facts, and had a conversation I have not been able to save (lost it in an Antigravity update) that I used to understand the assignment and how to write a webscraper. That being said, beyond tab autocomplete, this was written by me. 

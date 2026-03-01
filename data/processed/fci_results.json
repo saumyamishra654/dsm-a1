@@ -1,0 +1,18 @@
+{
+  "kerala_2018": {
+    "label": "Kerala Floods 2018",
+    "report_count": 346,
+    "total_affected": 5400000,
+    "affected_thousands": 5400.0,
+    "fci": 0.0641,
+    "fci_interpretation": "Under-reported"
+  },
+  "nigeria_2024": {
+    "label": "Nigeria Floods 2024",
+    "report_count": 396,
+    "total_affected": 1300000,
+    "affected_thousands": 1300.0,
+    "fci": 0.3046,
+    "fci_interpretation": "Over-covered"
+  }
+}

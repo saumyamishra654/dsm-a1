@@ -1,0 +1,4 @@
+title: India: Floods and Landslides - Jun 2018
+description: 
+glide: FL-2018-000134-IND
+countries: ['India', 'World']

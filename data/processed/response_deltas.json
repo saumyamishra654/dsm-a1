@@ -1,0 +1,17 @@
+{
+  "kerala_2018": {
+    "event_onset": "2018-08-08",
+    "first_report_date": "2018-08-09",
+    "first_report_title": "ACT Alliance Alert: India Floods Response, 9th August 2018",
+    "response_delta_hours": 24.0,
+    "response_delta_days": 1,
+    "note": "Filtered to first Kerala-specific flood report (Aug 8 onset). Earliest document in dataset is Jun 2018 landslide/weather bulletins from broader monsoon disaster classification."
+  },
+  "nigeria_2024": {
+    "event_onset": "2024-08-01",
+    "first_report_date": "2024-08-13",
+    "first_report_title": "Humanitarians sound the alarm on impact of flooding across West and Central Africa: more than 700,000 people affected this year already",
+    "response_delta_hours": 298.6,
+    "response_delta_days": 12
+  }
+}

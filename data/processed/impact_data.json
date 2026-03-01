@@ -1,0 +1,18 @@
+{
+  "kerala_2018": {
+    "label": "Kerala Floods 2018",
+    "total_deaths": 483,
+    "total_affected": 5400000,
+    "total_displaced": 1400000,
+    "economic_damage_usd_m": 3000,
+    "color": "#1565C0"
+  },
+  "nigeria_2024": {
+    "label": "Nigeria Floods 2024",
+    "total_deaths": 320,
+    "total_affected": 1300000,
+    "total_displaced": 390000,
+    "economic_damage_usd_m": 500,
+    "color": "#BF360C"
+  }
+}
